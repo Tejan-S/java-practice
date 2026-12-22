@@ -1,4 +1,4 @@
-public class Code {
+public class EvenOdd{
     public static void main(String[] args) {
     int arr[] = {14,3,27,9};
     for(int i=0;i <arr.length;i++){
