@@ -4,9 +4,10 @@ public class Palindrome {
         int reverse = 0;
         int original = nums;
 
-        if(nums < 0){
-            nums = -nums;
-        }
+        // if(nums < 0){
+        //     nums = -nums; //negitive values are not allowed in palindrome  this is note and out will not be posible
+
+        // }
 
         while(nums > 0){
         int digit = nums % 10;
