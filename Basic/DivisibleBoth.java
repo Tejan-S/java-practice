@@ -1,3 +1,6 @@
+//Return how many numbers are divisible by both 3 and 5.
+//Input to the function:  [15, 9, 30, 10, 45, 7]
+//Return from the function:  3
 public class DivisibleBoth {
     static int DivisibleBoth(int[]nums){
         int count = 0;
