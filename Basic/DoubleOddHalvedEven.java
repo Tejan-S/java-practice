@@ -1,4 +1,8 @@
 
+//Return a new array where every odd number is doubled and every even number is halved.
+//Input to the function:  [4, 7, 10, 3]
+//Return from the function:  [2, 14, 5, 6]
+
 import java.util.*;
 
 public class DoubleOddHalvedEven {
