@@ -1,5 +1,5 @@
 public class Armstrongnumber {
-    static boolean  Armstrongnumber(int n){
+    static boolean  Armstrongnumber (int n){
         int duplicate = n;
         int sum = 0;
 

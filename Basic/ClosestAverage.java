@@ -18,7 +18,7 @@ public class ClosestAverage {
     }
     public static void main(String[] args) {
         int[]nums = {2,9,4,15};
-        System.out.println();
+        System.out.println(Average(nums));
         
     }
     
