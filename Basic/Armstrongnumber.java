@@ -1,5 +1,5 @@
 public class Armstrongnumber {
-    static boolean  Armstrongnumber (int n){
+    static boolean  isArmstrong (int n){
         int duplicate = n;
         int sum = 0;
 
@@ -14,7 +14,7 @@ public class Armstrongnumber {
     public static void main(String[] args) {
         int n = 121;
 
-        boolean result = Armstrongnumber(n);
+        boolean result = isArmstrong(n);
 
         if(result){
             System.out.println("it is an armstrong number");
