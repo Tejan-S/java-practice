@@ -2,7 +2,7 @@
 //Input to the function:  [15, 9, 30, 10, 45, 7]
 //Return from the function:  3
 public class DivisibleBoth {
-    static int DivisibleBoth(int[]nums){
+    static int CheckDivisible(int[]nums){
         int count = 0;
 
         for (int i = 0; i < nums.length; i++) {
@@ -15,7 +15,7 @@ public class DivisibleBoth {
     }
     public static void main(String[] args) {
         int []nums = {15,9,30,10,45,7};
-        System.out.println(DivisibleBoth(nums));
+        System.out.println(CheckDivisible(nums));
     }
     
 }
