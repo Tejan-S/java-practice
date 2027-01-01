@@ -1,4 +1,8 @@
 import java.util.Arrays;
+//Given daily step counts, return how many days crossed 10,000 steps and the best day's steps,
+//as [days, best].
+//Input to the function:  [8000, 12000, 10500, 9000, 15000]
+//Return from the function:  [3, 15000]
 
 public class Hw11 {
     static int[] DailyStepBestdays(int[] steps){
